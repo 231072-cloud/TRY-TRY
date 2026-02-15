@@ -1,0 +1,125 @@
+﻿/* Body + font */
+body {
+    background: #0a0a0a;
+    font-family: 'Courier New', monospace;
+    text-align: center;
+    direction: ltr;
+    margin: 0;
+    padding: 0;
+    color: #0ff; /* Çááæä ÇáÃÓÇÓí äíæä ÓãÇæí */
+    overflow-x: hidden;
+}
+
+/* Game container */
+.game-container {
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 30px;
+    border-radius: 15px;
+    background: linear-gradient(145deg, #050505, #111111);
+    box-shadow: 0 0 20px #0ff, 0 0 40px #00f inset;
+    position: relative;
+}
+
+/* Main animated box */
+.box {
+    border: 2px solid #0ff;
+    padding: 20px;
+    margin: 20px 0;
+    font-size: 1.3em;
+    word-break: break-word;
+    border-radius: 12px;
+    background: rgba(0,0,0,0.6);
+    box-shadow: 0 0 10px #0ff, 0 0 20px #00f inset;
+    position: relative;
+    animation: pulse 2s infinite alternate;
+}
+
+/* Inner box challenge */
+.inner-box {
+    border: 1px dashed #0ff;
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 8px;
+    background: rgba(0,0,0,0.4);
+    box-shadow: 0 0 8px #00f inset;
+    transition: all 0.3s ease;
+}
+
+    .inner-box:hover {
+        box-shadow: 0 0 15px #0ff, 0 0 25px #00f inset;
+        transform: scale(1.02);
+    }
+
+/* Hint */
+.hint {
+    margin-top: 12px;
+    color: #0ff;
+    font-weight: bold;
+    text-shadow: 0 0 6px #0ff;
+}
+
+/* Input + button */
+input, button {
+    font-size: 1em;
+    padding: 12px;
+    margin: 5px;
+    border-radius: 6px;
+    border: 1px solid #0ff;
+    background: #000;
+    color: #0ff;
+    transition: 0.3s;
+}
+
+    input:focus {
+        outline: none;
+        border-color: #0ff;
+        box-shadow: 0 0 8px #0ff;
+    }
+
+    button:hover {
+        cursor: pointer;
+        background: #0ff;
+        color: #000;
+        box-shadow: 0 0 10px #0ff;
+    }
+
+/* Feedback messages */
+.success {
+    color: #0f0;
+    font-weight: bold;
+    text-shadow: 0 0 6px #0f0, 0 0 12px #0f0;
+}
+
+.error {
+    color: #f00;
+    font-weight: bold;
+    text-shadow: 0 0 6px #f00, 0 0 12px #f00;
+}
+
+/* Tables for cipher */
+table {
+    margin: 10px auto;
+    border-collapse: collapse;
+    color: #0ff;
+}
+
+td {
+    padding: 4px 6px;
+    border: 1px solid #0ff;
+}
+
+/* Animated pulse effect */
+@keyframes pulse {
+    0% {
+        box-shadow: 0 0 10px #0ff, 0 0 20px #00f inset;
+    }
+
+    50% {
+        box-shadow: 0 0 15px #0ff, 0 0 30px #00f inset;
+    }
+
+    100% {
+        box-shadow: 0 0 20px #0ff, 0 0 40px #00f inset;
+    }
+}
